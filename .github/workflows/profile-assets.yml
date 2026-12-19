@@ -1,0 +1,49 @@
+name: Profile assets
+
+# Regenerates assets/generated/*.svg from public GitHub data. Runs daily, on
+# demand, and when the generator itself changes. Its own commits use
+# GITHUB_TOKEN, which never starts another workflow run, and only touch
+# assets/generated, which is outside the push filter below.
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/generate-profile-assets.mjs
+      - .github/workflows/profile-assets.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-assets-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Generate SVGs from public GitHub data
+        run: node scripts/generate-profile-assets.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+
+      - name: Commit changed assets
+        run: |
+          if git diff --quiet -- assets/generated; then
+            echo "Assets unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated
+          git commit -m "chore: refresh profile assets"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

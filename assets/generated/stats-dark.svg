@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity summary</title>
+<desc id="desc">Statistics appear after the Profile assets workflow runs.</desc>
+<style>
+text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+.mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+
+</style>
+<rect x="0.5" y="0.5" width="959" height="195" rx="14" fill="#0b1020" stroke="#22305a"/>
+<rect x="32" y="24" width="212" height="76" rx="10" fill="#111a33" stroke="#22305a"/>
+<text x="48" y="58" font-size="24" font-weight="650" fill="#e6edf7">—</text>
+<text x="48" y="84" font-size="12.5" fill="#93a3c0">Contributions, last year</text>
+<rect x="260" y="24" width="212" height="76" rx="10" fill="#111a33" stroke="#22305a"/>
+<text x="276" y="58" font-size="24" font-weight="650" fill="#e6edf7">—</text>
+<text x="276" y="84" font-size="12.5" fill="#93a3c0">Current streak</text>
+<rect x="488" y="24" width="212" height="76" rx="10" fill="#111a33" stroke="#22305a"/>
+<text x="504" y="58" font-size="24" font-weight="650" fill="#e6edf7">—</text>
+<text x="504" y="84" font-size="12.5" fill="#93a3c0">Longest streak</text>
+<rect x="716" y="24" width="212" height="76" rx="10" fill="#111a33" stroke="#22305a"/>
+<text x="732" y="58" font-size="24" font-weight="650" fill="#e6edf7">—</text>
+<text x="732" y="84" font-size="12.5" fill="#93a3c0">Public repositories</text>
+<text x="32" y="120" font-size="12.5" fill="#93a3c0">Languages by code size, public non-fork repositories</text>
+<rect x="32" y="128" width="896" height="10" rx="3" fill="#17213f"/>
+<text x="32" y="168" font-size="12.5" fill="#93a3c0">Language mix of public repositories appears after the Profile assets workflow runs.</text>
+</svg>
