@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
 <title id="title">Contribution pipeline</title>
-<desc id="desc">85 contributions in the last year. Current streak 0 days, longest 3 days. The most active weeks are highlighted and travel from source to deployment.</desc>
+<desc id="desc">88 contributions in the last year. Current streak 1 days, longest 3 days. The most active weeks are highlighted and travel from source to deployment.</desc>
 <style>
 text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
 .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
@@ -18,13 +18,13 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 .p5 { animation: p5 7s cubic-bezier(.45,.05,.35,1) -4.38s infinite; }
 @keyframes p6 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 88.5px); } 90% { transform: translate(45.5px, 88.5px); opacity: 1; } 100% { transform: translate(45.5px, 88.5px); opacity: 0; } }
 .p6 { animation: p6 7s cubic-bezier(.45,.05,.35,1) -5.25s infinite; }
-@keyframes p7 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 74.5px); } 90% { transform: translate(31.5px, 74.5px); opacity: 1; } 100% { transform: translate(31.5px, 74.5px); opacity: 0; } }
+@keyframes p7 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 46.5px); } 90% { transform: translate(31.5px, 46.5px); opacity: 1; } 100% { transform: translate(31.5px, 46.5px); opacity: 0; } }
 .p7 { animation: p7 7s cubic-bezier(.45,.05,.35,1) -6.13s infinite; }
 @media (prefers-reduced-motion: reduce) { .pk { animation: none; } }
 </style>
 <rect x="0.5" y="0.5" width="959" height="269" rx="14" fill="#0b1020" stroke="#22305a"/>
 <text x="32" y="38" font-size="17" font-weight="600" fill="#e6edf7">Contribution pipeline</text>
-<text x="928" y="38" font-size="13" text-anchor="end" fill="#93a3c0">85 contributions in the last year</text>
+<text x="928" y="38" font-size="13" text-anchor="end" fill="#93a3c0">88 contributions in the last year</text>
 <rect x="111" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="111" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="111" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
@@ -395,7 +395,7 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <rect x="839" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="839" y="116" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="839" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="839" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="839" y="144" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <defs><linearGradient id="track" gradientUnits="userSpaceOnUse" x1="96" y1="0" x2="876" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
 <line x1="96" y1="196" x2="876" y2="196" stroke="url(#track)" stroke-width="3" stroke-linecap="round" stroke-opacity="0.8"/>
 <g>
@@ -428,7 +428,7 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <circle class="pk p5" cx="816.5" cy="135.5" r="4" fill="#a78bfa"/>
 <circle cx="830.5" cy="107.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
 <circle class="pk p6" cx="830.5" cy="107.5" r="4" fill="#22d3ee"/>
-<circle cx="844.5" cy="121.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p7" cx="844.5" cy="121.5" r="4" fill="#a78bfa"/>
+<circle cx="844.5" cy="149.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p7" cx="844.5" cy="149.5" r="4" fill="#a78bfa"/>
 <text x="32" y="256" font-size="12" fill="#93a3c0">Each packet is one of the 8 most active weeks, leaving its column of the year.</text>
 </svg>
