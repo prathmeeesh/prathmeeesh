@@ -21,37 +21,18 @@ jobs:
               except Exception as e: print('CHECK',url[:110],str(e)[:90],flush=True)
           with sync_playwright() as pw:
               b=pw.chromium.launch(channel='chrome',headless=True)
-              p=b.new_page(color_scheme='dark')
-              print('PROFILE',p.goto('https://github.com/prathmeeesh',wait_until='domcontentloaded').status,p.title())
-              art=p.locator('article.markdown-body').first
-              art.wait_for(timeout=12000)
-              print('CONTENT',art.inner_text()[:190])
-              for theme in ['light','dark']:
-                  p.emulate_media(color_scheme=theme,reduced_motion='no-preference')
-                  p.wait_for_timeout(900)
-                  for idx in [0,1,2]:
+              for theme in ['dark','light']:
+                  p=b.new_page(color_scheme=theme,reduced_motion='reduce')
+                  p.goto('https://github.com/prathmeeesh',wait_until='domcontentloaded')
+                  print('reduce',theme,p.evaluate("matchMedia('(prefers-reduced-motion:reduce)').matches"))
+                  art=p.locator('article.markdown-body').first
+                  art.wait_for(timeout=15000)
+                  for idx in [0,1,2,3]:
                       el=art.locator('picture img').nth(idx)
-                      src=el.evaluate('e=>e.currentSrc')
+                      el.scroll_into_view_if_needed()
+                      p.wait_for_timeout(500)
                       a=el.screenshot()
-                      p.wait_for_timeout(750)
-                      print('LIVE MOTION',theme,idx,a!=el.screenshot(),flush=True)
-                      if idx==1:
-                          t=b.new_page(reduced_motion='reduce')
-                          t.goto(src)
-                          print('STATIC',t.evaluate("""()=>[...document.querySelectorAll('.r,.static')].map(e=>getComputedStyle(e).display)"""))
-                          t.close()
-                  p.emulate_media(reduced_motion='reduce')
-                  p.wait_for_timeout(700)
-                  for idx in [0,1,2]:
-                      el=art.locator('picture img').nth(idx)
-                      a=el.screenshot()
-                      p.wait_for_timeout(650)
+                      p.wait_for_timeout(900)
                       print('REDUCED STILL',theme,idx,a==el.screenshot(),flush=True)
-              for u in ['https://github.com/prathmeeesh/prathmeeesh/blob/main/assets/divider.svg','https://www.linkedin.com/in/prathmesh-pawar-29b5a7228/']:
-                  t=b.new_page()
-                  try:
-                      res=t.goto(u,wait_until='domcontentloaded',timeout=16000)
-                      print('LINK',res.status,t.title()[:100],t.url.split('?')[0][:85])
-                  except Exception as e: print(str(e)[:125])
               b.close()
           PY
