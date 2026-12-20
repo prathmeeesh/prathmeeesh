@@ -4,21 +4,21 @@
 <style>
 text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
 .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
-@keyframes p0 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 88.5px); } 90% { transform: translate(633.5px, 88.5px); opacity: 1; } 100% { transform: translate(633.5px, 88.5px); opacity: 0; } }
+@keyframes p0 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 88.5px); } 90% { transform: translate(647.5px, 88.5px); opacity: 1; } 100% { transform: translate(647.5px, 88.5px); opacity: 0; } }
 .p0 { animation: p0 7s cubic-bezier(.45,.05,.35,1) 0.00s infinite; }
-@keyframes p1 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 46.5px); } 90% { transform: translate(591.5px, 46.5px); opacity: 1; } 100% { transform: translate(591.5px, 46.5px); opacity: 0; } }
+@keyframes p1 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 46.5px); } 90% { transform: translate(605.5px, 46.5px); opacity: 1; } 100% { transform: translate(605.5px, 46.5px); opacity: 0; } }
 .p1 { animation: p1 7s cubic-bezier(.45,.05,.35,1) -0.88s infinite; }
-@keyframes p2 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 88.5px); } 90% { transform: translate(227.5px, 88.5px); opacity: 1; } 100% { transform: translate(227.5px, 88.5px); opacity: 0; } }
+@keyframes p2 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 88.5px); } 90% { transform: translate(241.5px, 88.5px); opacity: 1; } 100% { transform: translate(241.5px, 88.5px); opacity: 0; } }
 .p2 { animation: p2 7s cubic-bezier(.45,.05,.35,1) -1.75s infinite; }
-@keyframes p3 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 116.5px); } 90% { transform: translate(87.5px, 116.5px); opacity: 1; } 100% { transform: translate(87.5px, 116.5px); opacity: 0; } }
+@keyframes p3 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 116.5px); } 90% { transform: translate(101.5px, 116.5px); opacity: 1; } 100% { transform: translate(101.5px, 116.5px); opacity: 0; } }
 .p3 { animation: p3 7s cubic-bezier(.45,.05,.35,1) -2.63s infinite; }
-@keyframes p4 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 74.5px); } 90% { transform: translate(73.5px, 74.5px); opacity: 1; } 100% { transform: translate(73.5px, 74.5px); opacity: 0; } }
+@keyframes p4 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 74.5px); } 90% { transform: translate(87.5px, 74.5px); opacity: 1; } 100% { transform: translate(87.5px, 74.5px); opacity: 0; } }
 .p4 { animation: p4 7s cubic-bezier(.45,.05,.35,1) -3.50s infinite; }
-@keyframes p5 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 60.5px); } 90% { transform: translate(59.5px, 60.5px); opacity: 1; } 100% { transform: translate(59.5px, 60.5px); opacity: 0; } }
+@keyframes p5 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 60.5px); } 90% { transform: translate(73.5px, 60.5px); opacity: 1; } 100% { transform: translate(73.5px, 60.5px); opacity: 0; } }
 .p5 { animation: p5 7s cubic-bezier(.45,.05,.35,1) -4.38s infinite; }
-@keyframes p6 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 88.5px); } 90% { transform: translate(45.5px, 88.5px); opacity: 1; } 100% { transform: translate(45.5px, 88.5px); opacity: 0; } }
+@keyframes p6 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 88.5px); } 90% { transform: translate(59.5px, 88.5px); opacity: 1; } 100% { transform: translate(59.5px, 88.5px); opacity: 0; } }
 .p6 { animation: p6 7s cubic-bezier(.45,.05,.35,1) -5.25s infinite; }
-@keyframes p7 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 46.5px); } 90% { transform: translate(31.5px, 46.5px); opacity: 1; } 100% { transform: translate(31.5px, 46.5px); opacity: 0; } }
+@keyframes p7 { 0% { transform: translate(0px, 0px); opacity: 0; } 6% { opacity: 1; } 28% { transform: translate(0px, 46.5px); } 90% { transform: translate(45.5px, 46.5px); opacity: 1; } 100% { transform: translate(45.5px, 46.5px); opacity: 0; } }
 .p7 { animation: p7 7s cubic-bezier(.45,.05,.35,1) -6.13s infinite; }
 @media (prefers-reduced-motion: reduce) { .pk { animation: none; } }
 </style>
@@ -84,14 +84,14 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <rect x="223" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="223" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="223" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="223" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="223" y="102" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="223" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="223" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="223" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="237" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="237" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="237" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="237" y="102" width="11" height="11" rx="2.5" fill="#0e4a63"/>
+<rect x="237" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="237" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="237" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="237" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
@@ -107,15 +107,15 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <rect x="265" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="265" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="265" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="265" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="265" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="265" y="130" width="11" height="11" rx="2.5" fill="#0e4a63"/>
+<rect x="265" y="144" width="11" height="11" rx="2.5" fill="#0b7490"/>
 <rect x="279" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="279" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="279" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="279" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="279" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="279" y="130" width="11" height="11" rx="2.5" fill="#0e4a63"/>
-<rect x="279" y="144" width="11" height="11" rx="2.5" fill="#0b7490"/>
+<rect x="279" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="279" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="293" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="293" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="293" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
@@ -285,16 +285,16 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <rect x="615" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="615" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="629" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="629" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="629" y="74" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="629" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="629" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="629" y="102" width="11" height="11" rx="2.5" fill="#0b7490"/>
 <rect x="629" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="629" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="629" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="643" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="643" y="74" width="11" height="11" rx="2.5" fill="#0e4a63"/>
+<rect x="643" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="643" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="643" y="102" width="11" height="11" rx="2.5" fill="#0b7490"/>
+<rect x="643" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="643" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="643" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="643" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
@@ -355,47 +355,41 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <rect x="755" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="755" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="769" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="769" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="769" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="769" y="74" width="11" height="11" rx="2.5" fill="#67e8f9"/>
+<rect x="769" y="88" width="11" height="11" rx="2.5" fill="#06b6d4"/>
 <rect x="769" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="769" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="769" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="769" y="130" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="769" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="783" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="783" y="74" width="11" height="11" rx="2.5" fill="#67e8f9"/>
-<rect x="783" y="88" width="11" height="11" rx="2.5" fill="#06b6d4"/>
+<rect x="783" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="783" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="783" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="783" y="116" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="783" y="130" width="11" height="11" rx="2.5" fill="#0e4a63"/>
-<rect x="783" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="783" y="116" width="11" height="11" rx="2.5" fill="#0e4a63"/>
+<rect x="783" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="783" y="144" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="797" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="797" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="797" y="74" width="11" height="11" rx="2.5" fill="#0b7490"/>
 <rect x="797" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="797" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="797" y="116" width="11" height="11" rx="2.5" fill="#0e4a63"/>
-<rect x="797" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="797" y="130" width="11" height="11" rx="2.5" fill="#0b7490"/>
 <rect x="797" y="144" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="811" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="811" y="74" width="11" height="11" rx="2.5" fill="#0b7490"/>
+<rect x="811" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="811" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="811" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="811" y="102" width="11" height="11" rx="2.5" fill="#67e8f9"/>
 <rect x="811" y="116" width="11" height="11" rx="2.5" fill="#0e4a63"/>
-<rect x="811" y="130" width="11" height="11" rx="2.5" fill="#0b7490"/>
-<rect x="811" y="144" width="11" height="11" rx="2.5" fill="#0e4a63"/>
+<rect x="811" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="811" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="825" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="825" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="825" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="825" y="102" width="11" height="11" rx="2.5" fill="#67e8f9"/>
+<rect x="825" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
 <rect x="825" y="116" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="825" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="825" y="144" width="11" height="11" rx="2.5" fill="#17213f"/>
+<rect x="825" y="144" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <rect x="839" y="60" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="839" y="74" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="839" y="88" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="839" y="102" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="839" y="116" width="11" height="11" rx="2.5" fill="#0e4a63"/>
-<rect x="839" y="130" width="11" height="11" rx="2.5" fill="#17213f"/>
-<rect x="839" y="144" width="11" height="11" rx="2.5" fill="#0e4a63"/>
 <defs><linearGradient id="track" gradientUnits="userSpaceOnUse" x1="96" y1="0" x2="876" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
 <line x1="96" y1="196" x2="876" y2="196" stroke="url(#track)" stroke-width="3" stroke-linecap="round" stroke-opacity="0.8"/>
 <g>
@@ -414,21 +408,21 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <circle cx="876" cy="196" r="10" fill="#111a33" stroke="#a78bfa" stroke-width="2"/>
 <text x="876" y="226" text-anchor="middle" font-size="13" fill="#93a3c0" class="mono">Deploy</text>
 </g>
-<circle cx="242.5" cy="107.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p0" cx="242.5" cy="107.5" r="4" fill="#22d3ee"/>
-<circle cx="284.5" cy="149.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p1" cx="284.5" cy="149.5" r="4" fill="#a78bfa"/>
-<circle cx="648.5" cy="107.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p2" cx="648.5" cy="107.5" r="4" fill="#22d3ee"/>
-<circle cx="788.5" cy="79.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p3" cx="788.5" cy="79.5" r="4" fill="#a78bfa"/>
-<circle cx="802.5" cy="121.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p4" cx="802.5" cy="121.5" r="4" fill="#22d3ee"/>
-<circle cx="816.5" cy="135.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p5" cx="816.5" cy="135.5" r="4" fill="#a78bfa"/>
-<circle cx="830.5" cy="107.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p6" cx="830.5" cy="107.5" r="4" fill="#22d3ee"/>
-<circle cx="844.5" cy="149.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
-<circle class="pk p7" cx="844.5" cy="149.5" r="4" fill="#a78bfa"/>
+<circle cx="228.5" cy="107.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p0" cx="228.5" cy="107.5" r="4" fill="#22d3ee"/>
+<circle cx="270.5" cy="149.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p1" cx="270.5" cy="149.5" r="4" fill="#a78bfa"/>
+<circle cx="634.5" cy="107.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p2" cx="634.5" cy="107.5" r="4" fill="#22d3ee"/>
+<circle cx="774.5" cy="79.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p3" cx="774.5" cy="79.5" r="4" fill="#a78bfa"/>
+<circle cx="788.5" cy="121.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p4" cx="788.5" cy="121.5" r="4" fill="#22d3ee"/>
+<circle cx="802.5" cy="135.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p5" cx="802.5" cy="135.5" r="4" fill="#a78bfa"/>
+<circle cx="816.5" cy="107.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p6" cx="816.5" cy="107.5" r="4" fill="#22d3ee"/>
+<circle cx="830.5" cy="149.5" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle class="pk p7" cx="830.5" cy="149.5" r="4" fill="#a78bfa"/>
 <text x="32" y="256" font-size="12" fill="#93a3c0">Each packet is one of the 8 most active weeks, leaving its column of the year.</text>
 </svg>
