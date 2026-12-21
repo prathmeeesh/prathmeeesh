@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity summary</title>
-<desc id="desc">88 contributions in the last year; current streak 1 days; longest streak 3 days; 4 public repositories. Languages: JavaScript 51.7%, Python 23.5%, C# 15.2%, CSS 9.3%, HTML 0.2%, PowerShell 0.1%.</desc>
+<desc id="desc">88 contributions in the last year; current streak 0 days; longest streak 3 days; 4 public repositories. Languages: JavaScript 51.7%, Python 23.5%, C# 15.2%, CSS 9.3%, HTML 0.2%, PowerShell 0.1%.</desc>
 <style>
 text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
 .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
@@ -11,7 +11,7 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Ne
 <text x="48" y="58" font-size="24" font-weight="650" fill="#0f172a">88</text>
 <text x="48" y="84" font-size="12.5" fill="#4b5873">Contributions, last year</text>
 <rect x="260" y="24" width="212" height="76" rx="10" fill="#ffffff" stroke="#d6deec"/>
-<text x="276" y="58" font-size="24" font-weight="650" fill="#0f172a">1 day</text>
+<text x="276" y="58" font-size="24" font-weight="650" fill="#0f172a">0 days</text>
 <text x="276" y="84" font-size="12.5" fill="#4b5873">Current streak</text>
 <rect x="488" y="24" width="212" height="76" rx="10" fill="#ffffff" stroke="#d6deec"/>
 <text x="504" y="58" font-size="24" font-weight="650" fill="#0f172a">3 days</text>
